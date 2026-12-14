@@ -1,0 +1,36 @@
+{
+  "frozen_input_count": 14,
+  "frozen_inputs_unchanged": true,
+  "first_and_corrected_byte_equality": {
+    "evaluated.json": true,
+    "summary.json": true,
+    "base-vectors.npz": true,
+    "aligned-vectors.npz": true,
+    "base-geometry.npz": true,
+    "aligned-geometry.npz": true
+  },
+  "independent_checker": "Terminal exit 0; both models, all 4M cosine scores and 1000 query paths checked per model.",
+  "source_commit": "1f16f8c",
+  "timing": [
+    {
+      "model": "base",
+      "shared_sort_seconds": 0.0012367919998723664,
+      "retrieval_seconds": {
+        "grid50": 0.27756453799952396,
+        "grid500": 2.4808545589937694,
+        "events": 3.1393233669989513
+      }
+    },
+    {
+      "model": "aligned",
+      "shared_sort_seconds": 0.0002039160001459095,
+      "retrieval_seconds": {
+        "grid50": 0.2872986349968869,
+        "grid500": 2.5779608889999963,
+        "events": 3.1385820929990587
+      }
+    }
+  ],
+  "timing_scope": "1000-query retrieval, excluding shared embeddings and score preparation; shared sort separately reported; one measurement, no speedup claim.",
+  "failed_attempt": "results/shared-order-failed retained; rejected by independent checker; not used in published findings."
+}

@@ -1,0 +1,17 @@
+{
+  "pin": "c8ddc41cdb0fcdf39f711875c9c72c14bbbbb0dc",
+  "file": "sources/hierarcaps_test.csv",
+  "sha256": "3474564194fd2a85e1d8f4dbe6e040c795e94677b2982cfb161b14908cae33b0",
+  "rows": 1000,
+  "columns": [
+    "id",
+    "captions",
+    "image_url"
+  ],
+  "unique_image_urls": 1000,
+  "caption_tier_counts": [
+    4
+  ],
+  "scores_computed": false,
+  "license_clearance_claimed": false
+}

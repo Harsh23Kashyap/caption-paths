@@ -1,0 +1,97 @@
+{
+  "frozen_inputs_unchanged": true,
+  "arrays": [
+    {
+      "model": "base",
+      "file": "vectors",
+      "array": "text",
+      "max_absolute_difference": 0.0,
+      "limit": 1e-07
+    },
+    {
+      "model": "base",
+      "file": "vectors",
+      "array": "image",
+      "max_absolute_difference": 0.0,
+      "limit": 1e-07
+    },
+    {
+      "model": "base",
+      "file": "vectors",
+      "array": "root",
+      "max_absolute_difference": 0.0,
+      "limit": 1e-07
+    },
+    {
+      "model": "base",
+      "file": "geometry",
+      "array": "radii",
+      "max_absolute_difference": 0.0,
+      "limit": 1e-06
+    },
+    {
+      "model": "base",
+      "file": "geometry",
+      "array": "scores",
+      "max_absolute_difference": 0.0,
+      "limit": 1e-06
+    },
+    {
+      "model": "aligned",
+      "file": "vectors",
+      "array": "text",
+      "max_absolute_difference": 0.0,
+      "limit": 1e-07
+    },
+    {
+      "model": "aligned",
+      "file": "vectors",
+      "array": "image",
+      "max_absolute_difference": 0.0,
+      "limit": 1e-07
+    },
+    {
+      "model": "aligned",
+      "file": "vectors",
+      "array": "root",
+      "max_absolute_difference": 0.0,
+      "limit": 1e-07
+    },
+    {
+      "model": "aligned",
+      "file": "geometry",
+      "array": "radii",
+      "max_absolute_difference": 0.0,
+      "limit": 1e-06
+    },
+    {
+      "model": "aligned",
+      "file": "geometry",
+      "array": "scores",
+      "max_absolute_difference": 0.0,
+      "limit": 1e-06
+    },
+    {
+      "file": "evaluated.json",
+      "first_equals_fresh_bytes": true,
+      "sha256": "ff2ac77f94ffd4c3e2ebe1c017536445d04062772d9891285008c668c37cf7b8"
+    },
+    {
+      "file": "summary.json",
+      "first_equals_fresh_bytes": true,
+      "sha256": "f1f19edc3c418caba2b357e4552b9a26ed4505e1906e673c558bb18f4b5543ad"
+    },
+    {
+      "file": "base-metadata.json",
+      "first_equals_fresh_bytes": true,
+      "sha256": "895569c87ffe71c506d11539aaa00cf3be23c522d88e4415f61e948ece7caf5b"
+    },
+    {
+      "file": "aligned-metadata.json",
+      "first_equals_fresh_bytes": true,
+      "sha256": "8bd75ed4544950501152694c2509e2e44f1a58bd8f6f3a8b7853710b4e85f98a"
+    }
+  ],
+  "grid_paths_subset_of_event_paths": 4000,
+  "subset_property_is_not_a_semantic_gain": true
+}

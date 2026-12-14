@@ -1,0 +1,16 @@
+{
+  "PROTOCOL.md": "dc08f1d71d2a608a43f7fe3f6ad7195a39d09cf5cd9ef4115b5be119720c633a",
+  "build_cohort.py": "285f83c34ae0e2e994163abf16c996ef13db49f53ffb92090b97eb627f3ea95e",
+  "cohort.json": "61a7b9e8bce8118bbb8da08c4a45c67466aa22036477e93b78b30ca89b26c749",
+  "collect.py": "6c74c43995ef829a605eb777872e9a2ca72f89fef4979cf06bf951780c382061",
+  "analyze.py": "f33b3dec0550562e5d2a7d38753931832ff0f27084f499c8bcbc5a429ebc2c97",
+  "check.py": "0bcc40dda7249ed986059a011ae5ccdabcbf1860e242b5b813d155836adfe38a",
+  "check_algorithm_fixtures.py": "4ec82dc295f8243b876125999aec8fcf53948321d601ac56707da6705378b178",
+  "requirements-lock.txt": "f09eb54cacc278a4876f7c11677836a1d0b6c8c57d5727e07cf8816e78c886ea",
+  "DATA_PREFLIGHT.json": "ca2bbd7b2b11021df9180b497db861f50ceecf699c484681b32d71e41e620fc9",
+  "IMAGE_INPUTS.json": "c600ed662cece0c5557c12f5ad768f1cebb350c9865967f6ee42acab2ea628a9",
+  "MODEL_PREFLIGHT.json": "f9a50a8ef01fb604af89182439e47ae1d0a31ade009d0cc568aaab7c5bc24aeb",
+  "MODEL_INPUT_VALIDATION.json": "eed7e5e6af00cffc69ad408bdf6475ed507f7b0e6b686b400274ce3acfa43fa0",
+  "SOURCE_ACQUISITION.json": "c1c5e2830fbd1cefbc5587644735ab2c12285f03203b66beeee71c11a403931c",
+  "PAPER_READ_LEDGER.md": "b8214623849ea5b92dc2f589bb64da0e03e7d7156d5fe5bffe2ecbe879e5f0b0"
+}

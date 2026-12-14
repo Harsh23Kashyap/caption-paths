@@ -1,0 +1,66 @@
+{
+  "upstream_pin": "c8ddc41cdb0fcdf39f711875c9c72c14bbbbb0dc",
+  "upstream_license": null,
+  "files": [
+    {
+      "url": "https://tech.cornell.edu/people/hadar-averbuch-elor/",
+      "file": "projects/hadar-averbuch-elor/sources/faculty.html",
+      "bytes": 183826,
+      "sha256": "6255636b10d2faaecf652a24ffc5e1a2016718f7b3be9548b05d07b91fe3fd81"
+    },
+    {
+      "url": "https://www.cs.cornell.edu/~he93/",
+      "file": "projects/hadar-averbuch-elor/sources/personal.html",
+      "bytes": 51786,
+      "sha256": "ba1515fdc5764a239f479f131c2291e0d1a84fa4d6280d2d687992ec31054985"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2407.08521v2",
+      "file": "projects/hadar-averbuch-elor/sources/paper.pdf",
+      "bytes": 4437405,
+      "sha256": "e1d16a3e41ef012cdc52c771276d8b34b3b3f1ae14768f401859f94963c3a45c"
+    },
+    {
+      "url": "https://github.com/TAU-VAILab/hierarcaps/blob/c8ddc41cdb0fcdf39f711875c9c72c14bbbbb0dc/README.md",
+      "file": "projects/hadar-averbuch-elor/sources/upstream-README.md",
+      "bytes": 1291,
+      "sha256": "47b6aff6599b114a97fdbe5b7a93b419b7ab77ec4293d8704afa54aa268424fc"
+    },
+    {
+      "url": "https://github.com/TAU-VAILab/hierarcaps/blob/c8ddc41cdb0fcdf39f711875c9c72c14bbbbb0dc/code/README.md",
+      "file": "projects/hadar-averbuch-elor/sources/upstream-code-README.md",
+      "bytes": 1013,
+      "sha256": "2b31213eb096f57be5ddad6566dae20d34103a6d91e5b38b0bb9f6268f921b43"
+    },
+    {
+      "url": "https://github.com/TAU-VAILab/hierarcaps/blob/c8ddc41cdb0fcdf39f711875c9c72c14bbbbb0dc/code/eval.py",
+      "file": "projects/hadar-averbuch-elor/sources/upstream-code-eval.py",
+      "bytes": 2021,
+      "sha256": "6dc204c2f674dd993ba622371ab663f19281205ddd44f23f3368c898e5730b5d"
+    },
+    {
+      "url": "https://github.com/TAU-VAILab/hierarcaps/blob/c8ddc41cdb0fcdf39f711875c9c72c14bbbbb0dc/code/evaluation/evaluator.py",
+      "file": "projects/hadar-averbuch-elor/sources/upstream-code-evaluation-evaluator.py",
+      "bytes": 1832,
+      "sha256": "6a70ff51fda30b2626471365fa3dc2d9d591c941b8bf74e3655ffd7584a7fe0e"
+    },
+    {
+      "url": "https://github.com/TAU-VAILab/hierarcaps/blob/c8ddc41cdb0fcdf39f711875c9c72c14bbbbb0dc/code/evaluation/hierarchical_retrieval.py",
+      "file": "projects/hadar-averbuch-elor/sources/upstream-code-evaluation-hierarchical_retrieval.py",
+      "bytes": 7074,
+      "sha256": "aefb2a77815612913eab00ad8fb5a2822e3c295440c603e247ae60add3995c34"
+    },
+    {
+      "url": "https://github.com/TAU-VAILab/hierarcaps/blob/c8ddc41cdb0fcdf39f711875c9c72c14bbbbb0dc/code/requirements.txt",
+      "file": "projects/hadar-averbuch-elor/sources/upstream-code-requirements.txt",
+      "bytes": 160,
+      "sha256": "c267002f10035300d43ccfed7eeef762e634c37b2b101d1086569b8ee61d15b7"
+    },
+    {
+      "url": "https://github.com/TAU-VAILab/hierarcaps/blob/c8ddc41cdb0fcdf39f711875c9c72c14bbbbb0dc/data/README.md",
+      "file": "projects/hadar-averbuch-elor/sources/upstream-data-README.md",
+      "bytes": 852,
+      "sha256": "f93e5fbefcc19f91865e32f78cb51c9245b690c013ff81d4ee5b170fbf65277a"
+    }
+  ]
+}

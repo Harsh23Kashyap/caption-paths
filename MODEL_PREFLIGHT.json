@@ -1,0 +1,42 @@
+[
+  {
+    "model": "openai/clip-vit-base-patch32",
+    "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+    "gated": false,
+    "private": false,
+    "license": null,
+    "files": [
+      ".gitattributes",
+      "README.md",
+      "config.json",
+      "flax_model.msgpack",
+      "merges.txt",
+      "preprocessor_config.json",
+      "pytorch_model.bin",
+      "special_tokens_map.json",
+      "tf_model.h5",
+      "tokenizer.json",
+      "tokenizer_config.json",
+      "vocab.json"
+    ]
+  },
+  {
+    "model": "malper/hierarcaps-clip-b",
+    "revision": "9f253278f4e27a84884eaf1a0ca006ed2fa0f92e",
+    "gated": false,
+    "private": false,
+    "license": "mit",
+    "files": [
+      ".gitattributes",
+      "README.md",
+      "config.json",
+      "merges.txt",
+      "preprocessor_config.json",
+      "pytorch_model.bin",
+      "special_tokens_map.json",
+      "tokenizer.json",
+      "tokenizer_config.json",
+      "vocab.json"
+    ]
+  }
+]

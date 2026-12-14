@@ -1,0 +1,20 @@
+[
+  {
+    "model": "base",
+    "shared_sort_seconds": 0.0012367919998723664,
+    "retrieval_seconds": {
+      "grid50": 0.27756453799952396,
+      "grid500": 2.4808545589937694,
+      "events": 3.1393233669989513
+    }
+  },
+  {
+    "model": "aligned",
+    "shared_sort_seconds": 0.0002039160001459095,
+    "retrieval_seconds": {
+      "grid50": 0.2872986349968869,
+      "grid500": 2.5779608889999963,
+      "events": 3.1385820929990587
+    }
+  }
+]

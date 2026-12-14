@@ -1,0 +1,9 @@
+# Reading coverage
+
+Emergent Visual-Semantic Hierarchies in Image-Text Representations, arXiv2407.08521v2. PDF34physicalpages,1683extractedlines. Read all text including references, SupplementaryA–C.7 and Tables1–7 in ranges1–210,211–420,421–650,651–860,861–1080,1081–1300,1301–1500,1501–1683. Rendered physical12(Table1) and25(EC-to-RE derivation) visually inspected. Other figures not manually inspected.
+
+Pinned releasedsource c8ddc41cdb0fcdf39f711875c9c72c14bbbbb0dc: rootREADME, codeREADME, eval.py, evaluation/evaluator.py, evaluation/hierarchical_retrieval.py, requirements and dataREADME fully read. train.py,qual.py,qualitative_evaluator.py and website scripts not read; no whole-repository reading claim. Large recursive tree output truncated: not a reviewed full tree. API license=null; no redistribution permission inferred. Source hashes in SOURCE_ACQUISITION.json.
+
+PaperB.5 describes50 radial retrieval points with an image-dependent range and omitting the closest-origin prediction. Released HCEvaluator instead builds50 global rmin..rmax masks over all caption radii and retains the initial prediction. This is an interpretation discrepancy to preserve, not an author-confirmed bug. A reproduction must label exactly which reference is followed. Test metric is unique ground-truth caption precision and level-wise multi-reference recall; tau_d checks caption radius order. No original results locally reproduced yet.
+
+Possible extension, unrun: exact radial activation-event retrieval versus declared discrete50/500step controls. Freeze model/data/metrics and protocol before scoring; quantify precision-recall/cost tradeoffs without tuning on the test set. Author paper already cautions that branching semantics exceed a single chain. Do not imply that numerical radius order proves logical entailment.

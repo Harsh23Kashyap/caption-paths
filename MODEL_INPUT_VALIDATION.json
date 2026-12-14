@@ -1,0 +1,45 @@
+[
+  {
+    "model": "openai/clip-vit-base-patch32",
+    "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+    "files": {
+      "tokenizer_config.json": "34b7336e4bee12e0a9730eaf5189f582ef3c3eea5027f65730e5717256755aad",
+      "special_tokens_map.json": "f8c0d6c39aee3f8431078ef6646567b0aba7f2246e9c54b8b99d55c22b707cbf",
+      "config.json": "b575ef3c36f2a057fa19e221650105052d61cc9c1a972ec15019c6261ec98770",
+      "tokenizer.json": "b556ac8c99757ffb677208af34bc8c6721572114111a6e0aaf5fa69ff0b8d842",
+      "README.md": "8f0e8c678e0afe5f384f3bf8a6694c1cb53c41e52f86277967b6c5354cb0f9f4",
+      "merges.txt": "f526393189112391ce6f9795d4695f704121ce452c3aad1f5335cc41337eba85",
+      "pytorch_model.bin": "a63082132ba4f97a80bea76823f544493bffa8082296d62d71581a4feff1576f",
+      "vocab.json": "5047b556ce86ccaf6aa22b3ffccfc52d391ea4accdab9c2f2407da5b742d4363",
+      "preprocessor_config.json": "910e70b3956ac9879ebc90b22fb3bc8a75b6a0677814500101a4c072bd7857bd"
+    },
+    "strict_state_load": true,
+    "legacy_position_id_buffers_omitted": [
+      "text_model.embeddings.position_ids",
+      "vision_model.embeddings.position_ids"
+    ],
+    "processor_loaded": true,
+    "forward_calls": 0,
+    "projection_dim": 512
+  },
+  {
+    "model": "malper/hierarcaps-clip-b",
+    "revision": "9f253278f4e27a84884eaf1a0ca006ed2fa0f92e",
+    "files": {
+      "tokenizer_config.json": "60ba2912bc6344c94bc16bbdec27fa1209409167b6f2fdf3cfe9e65462ea3967",
+      "special_tokens_map.json": "c4864a9376a8401918425bed71fc14fc0e81f9b59ec45c1cf96cccb2df508eac",
+      "config.json": "65d430e4c4b072f3e2b9d6b167198c9d8507240d0bf1a01bd7b17136165b3a29",
+      "tokenizer.json": "aa0d9bb372582dd2fee64ac2f6cf17d553a85208ef96c116f35b47c06e1aca67",
+      "README.md": "fb4372c7402de16986b43395f156201da3aba003cc1f91a35d5f2e895033f11e",
+      "merges.txt": "9fd691f7c8039210e0fced15865466c65820d09b63988b0174bfe25de299051a",
+      "pytorch_model.bin": "8ef841cbc9582e2bbf82ff0f650f0f5b9db9fd00bd32cad49bba1b2243e8f118",
+      "vocab.json": "5047b556ce86ccaf6aa22b3ffccfc52d391ea4accdab9c2f2407da5b742d4363",
+      "preprocessor_config.json": "6652117bf1702428f09a2eabb0fe985f7582b46ef22f9cac789034a86da128f3"
+    },
+    "strict_state_load": true,
+    "legacy_position_id_buffers_omitted": [],
+    "processor_loaded": true,
+    "forward_calls": 0,
+    "projection_dim": 512
+  }
+]
